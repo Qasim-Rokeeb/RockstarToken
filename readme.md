@@ -2,7 +2,7 @@
 # 🎸 RockstarToken (ROCK)
 
 A standard ERC-20–style token deployed and verified on **Base Sepolia Testnet**.  
-The `RockstarToken` is a fixed-supply token with standard transfer and approval mechanics.
+The `RockstarToken` is a fixed-supply token with standard transfer and approval mechanics. It involves a token supply of 1,000,000 ROCK. 
 
 ---
 
